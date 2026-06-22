@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claim Your Voucher</title>
+    <style>
+        :root {
+            --bg-color: #fdf5f6;
+            --top-bar: #fce8ea;
+            --step-number-bg: #e6aeb0;
+            --text-main: #333;
+            --text-muted: #777;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+        }
+
+        .top-bar {
+            background-color: var(--top-bar);
+            text-align: center;
+            padding: 8px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .logo {
+            max-width: 180px;
+            margin-bottom: 20px;
+        }
+
+        .subtitle {
+            margin-bottom: 30px;
+            font-size: 15px;
+        }
+
+        .steps-container {
+            text-align: left;
+            margin-bottom: 25px;
+        }
+
+        .step {
+            background-color: #fff;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .step-number {
+            background-color: var(--step-number-bg);
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 15px;
+            font-size: 12px;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .cta-btn {
+            background-color: #000;
+            color: #fff;
+            border: none;
+            width: 100%;
+            padding: 16px;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+            display: block; /* Added to make the link behave like a full-width button */
+            text-decoration: none; /* Removes the default underline from links */
+            box-sizing: border-box; /* Ensures padding doesn't affect the 100% width */
+        }
+
+        .cta-btn:hover {
+            transform: scale(1.02);
+        }
+
+        .disclaimer {
+            font-size: 11px;
+            color: var(--text-muted);
+            margin-top: 10px;
+        }
+
+        .faq-section {
+            text-align: left;
+            margin-top: 40px;
+        }
+
+        .faq-section h3 {
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        details {
+            background: #fff;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+            overflow: hidden;
+        }
+
+        summary {
+            padding: 15px 20px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '\2304';
+            font-size: 16px;
+            color: var(--text-muted);
+        }
+
+        details[open] summary::after {
+            content: '\2303';
+        }
+
+        .faq-content {
+            padding: 0 20px 15px 20px;
+            font-size: 13px;
+            color: #555;
+            line-height: 1.5;
+            border-top: 1px solid #f0f0f0;
+            margin-top: 5px;
+            padding-top: 15px;
+        }
+
+        .rating {
+            margin-top: 30px;
+            font-size: 13px;
+            font-weight: 500;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .stars {
+            color: #00b67a;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        3,500+ People Already Claimed
+    </div>
+
+    <div class="container">
+        <img src="Screenshot 2026-06-22 213511.png" alt="Pandora Logo" class="logo">
+        
+        <p class="subtitle">Claim your <strong>$500</strong> Pandora voucher</p>
+
+        <div class="steps-container">
+            <div class="step">
+                <div class="step-number">1</div>
+                <div>Click "Claim Now"</div>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <div>Enter your email and basic info</div>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <div>Complete 4-5 sponsored deals</div>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <div>Enjoy your $500 voucher!</div>
+            </div>
+        </div>
+
+        <a href="https://linkthem.net/aff_c?offer_id=186&aff_id=139300" class="cta-btn">CLAIM NOW</a>
+        
+        <p class="disclaimer">Completion of sponsored deals is required to claim your voucher.</p>
+
+        <div class="faq-section">
+            <h3>Frequently Asked Questions</h3>
+            
+            <details>
+                <summary>How long do the deals take?</summary>
+                <div class="faq-content">Most deals take just a few minutes each. The whole process is typically completed in 15–30 minutes.</div>
+            </details>
+
+            <details>
+                <summary>What are deals?</summary>
+                <div class="faq-content">Deals are special offers from our sponsors — free trials, app downloads, or sign-ups that help us fund this giveaway.</div>
+            </details>
+
+            <details>
+                <summary>How many deals do I have to do?</summary>
+                <div class="faq-content">You'll need to complete 4-5 sponsored deals to qualify for your voucher.</div>
+            </details>
+
+            <details>
+                <summary>When will I receive my voucher?</summary>
+                <div class="faq-content">Once all deals are verified (usually within 24 hours), your $500 Pandora voucher is delivered straight to your email.</div>
+            </details>
+        </div>
+
+        <div class="rating">
+            <span>Excellent</span>
+            <span class="stars">★★★★★</span>
+            <span style="color: var(--text-muted)">4.9 / 5</span>
+        </div>
+    </div>
+
+</body>
+</html>
